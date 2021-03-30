@@ -4,94 +4,94 @@
 
 ### APRIL
 
-• **APRIL**: = 3
+• **APRIL**: = 4
 
-Defined in: [Month.ts:5](https://github.com/ByDSA/date-ops/blob/e4c5d9d/src/Month.ts#L5)
+Defined in: [Month.ts:5](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/Month.ts#L5)
 
 ___
 
 ### AUGUST
 
-• **AUGUST**: = 7
+• **AUGUST**: = 8
 
-Defined in: [Month.ts:9](https://github.com/ByDSA/date-ops/blob/e4c5d9d/src/Month.ts#L9)
+Defined in: [Month.ts:9](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/Month.ts#L9)
 
 ___
 
 ### DECEMBER
 
-• **DECEMBER**: = 11
+• **DECEMBER**: = 12
 
-Defined in: [Month.ts:13](https://github.com/ByDSA/date-ops/blob/e4c5d9d/src/Month.ts#L13)
+Defined in: [Month.ts:13](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/Month.ts#L13)
 
 ___
 
 ### FEBRUARY
 
-• **FEBRUARY**: = 1
+• **FEBRUARY**: = 2
 
-Defined in: [Month.ts:3](https://github.com/ByDSA/date-ops/blob/e4c5d9d/src/Month.ts#L3)
+Defined in: [Month.ts:3](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/Month.ts#L3)
 
 ___
 
 ### JANUARY
 
-• **JANUARY**: = 0
+• **JANUARY**: = 1
 
-Defined in: [Month.ts:2](https://github.com/ByDSA/date-ops/blob/e4c5d9d/src/Month.ts#L2)
+Defined in: [Month.ts:2](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/Month.ts#L2)
 
 ___
 
 ### JULY
 
-• **JULY**: = 6
+• **JULY**: = 7
 
-Defined in: [Month.ts:8](https://github.com/ByDSA/date-ops/blob/e4c5d9d/src/Month.ts#L8)
+Defined in: [Month.ts:8](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/Month.ts#L8)
 
 ___
 
 ### JUNE
 
-• **JUNE**: = 5
+• **JUNE**: = 6
 
-Defined in: [Month.ts:7](https://github.com/ByDSA/date-ops/blob/e4c5d9d/src/Month.ts#L7)
+Defined in: [Month.ts:7](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/Month.ts#L7)
 
 ___
 
 ### MARCH
 
-• **MARCH**: = 2
+• **MARCH**: = 3
 
-Defined in: [Month.ts:4](https://github.com/ByDSA/date-ops/blob/e4c5d9d/src/Month.ts#L4)
+Defined in: [Month.ts:4](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/Month.ts#L4)
 
 ___
 
 ### MAY
 
-• **MAY**: = 4
+• **MAY**: = 5
 
-Defined in: [Month.ts:6](https://github.com/ByDSA/date-ops/blob/e4c5d9d/src/Month.ts#L6)
+Defined in: [Month.ts:6](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/Month.ts#L6)
 
 ___
 
 ### NOVEMBER
 
-• **NOVEMBER**: = 10
+• **NOVEMBER**: = 11
 
-Defined in: [Month.ts:12](https://github.com/ByDSA/date-ops/blob/e4c5d9d/src/Month.ts#L12)
+Defined in: [Month.ts:12](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/Month.ts#L12)
 
 ___
 
 ### OCTOBER
 
-• **OCTOBER**: = 9
+• **OCTOBER**: = 10
 
-Defined in: [Month.ts:11](https://github.com/ByDSA/date-ops/blob/e4c5d9d/src/Month.ts#L11)
+Defined in: [Month.ts:11](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/Month.ts#L11)
 
 ___
 
 ### SEPTEMBER
 
-• **SEPTEMBER**: = 8
+• **SEPTEMBER**: = 9
 
-Defined in: [Month.ts:10](https://github.com/ByDSA/date-ops/blob/e4c5d9d/src/Month.ts#L10)
+Defined in: [Month.ts:10](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/Month.ts#L10)
