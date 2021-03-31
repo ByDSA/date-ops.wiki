@@ -6,7 +6,7 @@
 
 • **DAYS**: = "days"
 
-Defined in: [TimeUnit.ts:6](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/TimeUnit.ts#L6)
+Defined in: [TimeUnit.ts:6](https://github.com/ByDSA/date-ops/blob/2be9708/src/TimeUnit.ts#L6)
 
 ___
 
@@ -14,7 +14,7 @@ ___
 
 • **HOURS**: = "hours"
 
-Defined in: [TimeUnit.ts:5](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/TimeUnit.ts#L5)
+Defined in: [TimeUnit.ts:5](https://github.com/ByDSA/date-ops/blob/2be9708/src/TimeUnit.ts#L5)
 
 ___
 
@@ -22,7 +22,7 @@ ___
 
 • **MILLISECONDS**: = "milliseconds"
 
-Defined in: [TimeUnit.ts:2](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/TimeUnit.ts#L2)
+Defined in: [TimeUnit.ts:2](https://github.com/ByDSA/date-ops/blob/2be9708/src/TimeUnit.ts#L2)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 • **MINUTES**: = "minutes"
 
-Defined in: [TimeUnit.ts:4](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/TimeUnit.ts#L4)
+Defined in: [TimeUnit.ts:4](https://github.com/ByDSA/date-ops/blob/2be9708/src/TimeUnit.ts#L4)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 • **MONTHS**: = "months"
 
-Defined in: [TimeUnit.ts:7](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/TimeUnit.ts#L7)
+Defined in: [TimeUnit.ts:7](https://github.com/ByDSA/date-ops/blob/2be9708/src/TimeUnit.ts#L7)
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 • **SECONDS**: = "seconds"
 
-Defined in: [TimeUnit.ts:3](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/TimeUnit.ts#L3)
+Defined in: [TimeUnit.ts:3](https://github.com/ByDSA/date-ops/blob/2be9708/src/TimeUnit.ts#L3)
 
 ___
 
@@ -54,4 +54,4 @@ ___
 
 • **YEARS**: = "years"
 
-Defined in: [TimeUnit.ts:8](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/TimeUnit.ts#L8)
+Defined in: [TimeUnit.ts:8](https://github.com/ByDSA/date-ops/blob/2be9708/src/TimeUnit.ts#L8)

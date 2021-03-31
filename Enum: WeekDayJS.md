@@ -6,7 +6,7 @@
 
 • **FRIDAY**: = 5
 
-Defined in: [WeekDayJS.ts:6](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/WeekDayJS.ts#L6)
+Defined in: [WeekDayJS.ts:6](https://github.com/ByDSA/date-ops/blob/2be9708/src/WeekDayJS.ts#L6)
 
 ___
 
@@ -14,7 +14,7 @@ ___
 
 • **MONDAY**: = 1
 
-Defined in: [WeekDayJS.ts:2](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/WeekDayJS.ts#L2)
+Defined in: [WeekDayJS.ts:2](https://github.com/ByDSA/date-ops/blob/2be9708/src/WeekDayJS.ts#L2)
 
 ___
 
@@ -22,7 +22,7 @@ ___
 
 • **SATURDAY**: = 6
 
-Defined in: [WeekDayJS.ts:7](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/WeekDayJS.ts#L7)
+Defined in: [WeekDayJS.ts:7](https://github.com/ByDSA/date-ops/blob/2be9708/src/WeekDayJS.ts#L7)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 • **SUNDAY**: = 0
 
-Defined in: [WeekDayJS.ts:8](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/WeekDayJS.ts#L8)
+Defined in: [WeekDayJS.ts:8](https://github.com/ByDSA/date-ops/blob/2be9708/src/WeekDayJS.ts#L8)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 • **THURSDAY**: = 4
 
-Defined in: [WeekDayJS.ts:5](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/WeekDayJS.ts#L5)
+Defined in: [WeekDayJS.ts:5](https://github.com/ByDSA/date-ops/blob/2be9708/src/WeekDayJS.ts#L5)
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 • **TUESDAY**: = 2
 
-Defined in: [WeekDayJS.ts:3](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/WeekDayJS.ts#L3)
+Defined in: [WeekDayJS.ts:3](https://github.com/ByDSA/date-ops/blob/2be9708/src/WeekDayJS.ts#L3)
 
 ___
 
@@ -54,4 +54,4 @@ ___
 
 • **WEDNESDAY**: = 3
 
-Defined in: [WeekDayJS.ts:4](https://github.com/ByDSA/date-ops/blob/3ad67bd/src/WeekDayJS.ts#L4)
+Defined in: [WeekDayJS.ts:4](https://github.com/ByDSA/date-ops/blob/2be9708/src/WeekDayJS.ts#L4)
